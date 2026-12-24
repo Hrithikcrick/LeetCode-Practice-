@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0042-trapping-rain-water) |
+| [0094-binary-tree-inorder-traversal](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0144-binary-tree-preorder-traversal) |
 ## Monotonic Stack
 |  |
@@ -363,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0099-recover-binary-search-tree](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0099-recover-binary-search-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0207-course-schedule](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0207-course-schedule) |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0099-recover-binary-search-tree](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0099-recover-binary-search-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0144-binary-tree-preorder-traversal) |
 ## Binary Search Tree
@@ -393,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0099-recover-binary-search-tree](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0099-recover-binary-search-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Hrithikcrick/LeetCode-Practice-/tree/master/0144-binary-tree-preorder-traversal) |
 ## Bubble Sort
